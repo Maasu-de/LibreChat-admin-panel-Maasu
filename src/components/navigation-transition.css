@@ -252,6 +252,7 @@ html[data-navigation-destination='groups'] .navigation-shell-link[data-section='
   background: #2a2a2c;
   color: #fff;
 }
+html[data-navigation-destination='mcp'] .navigation-shell-link[data-section='mcp'],
 html[data-navigation-destination='audit'] .navigation-shell-link[data-section='audit'] {
   background: #2a2a2c;
   color: #fff;

@@ -23,7 +23,7 @@ const destinations = {
   '': 'overview',
   '/policies': 'policies',
   '/termlists/categories': 'termlists',
-  '/mcp-connections': undefined,
+  '/mcp-connections': 'mcp',
   '/audit': 'audit',
   '/finance': 'finance',
 } as const;

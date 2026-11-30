@@ -141,6 +141,10 @@ describe('sidebar mode selection', () => {
       ['Chat', 'https://gateway.example/api/auth/open-chat'],
       ['Homepage', 'https://gateway.example'],
     ]);
+    expect(navigation.getByRole('link', { name: 'MCP Connections' })).toHaveAttribute(
+      'data-navigation-destination',
+      'mcp',
+    );
     expect(navigation.getByRole('link', { name: 'Groups & Membership' })).toHaveAttribute(
       'aria-current',
       'page',

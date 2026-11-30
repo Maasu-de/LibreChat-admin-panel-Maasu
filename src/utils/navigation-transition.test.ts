@@ -44,6 +44,17 @@ describe('cross-app navigation feedback', () => {
     expect(document.cookie).toContain('governance-navigation=groups');
     stop();
   });
+  it('starts the outgoing transition to MCP Connections', () => {
+    const anchor = link();
+    anchor.href = '/admin/mcp-connections';
+    anchor.dataset.navigationDestination = 'mcp';
+    const stop = installNavigationProgress();
+    click(anchor);
+    expect(document.documentElement.dataset.navigationState).toBe('outgoing');
+    expect(document.documentElement.dataset.navigationDestination).toBe('mcp');
+    expect(document.cookie).toContain('governance-navigation=mcp');
+    stop();
+  });
   it.each([
     { ctrlKey: true },
     { metaKey: true },
