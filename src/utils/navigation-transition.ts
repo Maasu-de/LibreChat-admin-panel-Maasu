@@ -7,6 +7,7 @@ const sections = {
   policies: 'Governance Policy',
   termlists: 'Confidential Terms',
   groups: 'Groups & Membership',
+  mcp: 'MCP Connections',
   audit: 'Audit Log',
   finance: 'Cost & Usage',
 };
